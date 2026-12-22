@@ -7,6 +7,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Changed
 Update dependencies.
 
+### Fixed
+- The rules file is now always passed to the ZAP scan, so entries other than `IGNORE` (for example `OUTOFSCOPE`) are applied. [zaproxy/action-baseline#44](https://github.com/zaproxy/action-baseline/issues/44)
+
 ## [0.13.0] - 2025-10-24
 ### Changed
 - Update dependencies.

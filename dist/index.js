@@ -151269,7 +151269,7 @@ async function run() {
         let command = (`docker run -v ${workspace}:/zap/wrk/:rw --network="host" -e ZAP_AUTH_HEADER -e ZAP_AUTH_HEADER_VALUE -e ZAP_AUTH_HEADER_SITE ` +
             `-t ${docker_name} zap-full-scan.py -t ${target} -J ${jsonReportName} -w ${mdReportName}  -r ${htmlReportName} ${cmdOptions}`);
 
-        if (plugins.length !== 0) {
+        if (rulesFileLocation) {
             command = command + ` -c ${rulesFileLocation}`
         }
 
